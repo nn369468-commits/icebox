@@ -1,0 +1,33 @@
+# مفاتيح التوقيع وأي بيانات اعتماد — ممنوعة في الريبو
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+CREDENTIALS.txt
+*.pass
+*.pwd
+
+# نواتج البناء
+build/
+classes/
+gen/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.zip
+*.idsig
+out/
+dist/
+
+# بيئة وأدوات
+.gradle/
+local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
